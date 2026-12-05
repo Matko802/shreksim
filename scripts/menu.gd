@@ -26,7 +26,7 @@ var update_stage := 0
 @onready var lang_option: OptionButton = %LangOption
 @onready var pages_label: Label = %PagesLabel
 @onready var esc_label: Label = %EscLabel
-@onready var remake_label: Label = $Card/Remake
+@onready var remake_label: Label = $Remake
 
 var menu_time := 0.0
 

@@ -841,14 +841,10 @@ radius = 0.4784
 data_directory = "res://assets/maps/terrain3d/"
 material = ExtResource("t3d_material")
 assets = ExtResource("t3d_assets")
-collision_mode = 1
 collision_shape_size = 32
-collision_radius = 64
 mesh_lods = 4
 mesh_size = 16
-vertex_spacing = 1.0
-cull_margin = 0.0
-free_editor_textures = true
+displacement_sharpness = 0.5
 top_level = true
 metadata/_edit_lock_ = true
 
@@ -8520,7 +8516,7 @@ pixel_size = 0.02
 texture = ExtResource("tree_tex2")
 
 [node name="Tree430" type="Node3D" parent="Trees" unique_id=211342639]
-transform = Transform3D(-1, 0, 0.000048, 0, 1, 0, -0.000048, 0, -1, -160.40738, -0.05493, 27.565338)
+transform = Transform3D(-1, 0, 4.8e-05, 0, 1, 0, -4.8e-05, 0, -1, -160.40738, -0.05493, 27.565338)
 
 [node name="CrossA" type="Sprite3D" parent="Trees/Tree430" unique_id=1244236465]
 transform = Transform3D(1.056853, 0, 1.056853, 0, 1.494616, 0, -1.056853, 0, 1.056853, 0, 10.761235, 0)
@@ -9495,7 +9491,7 @@ pixel_size = 0.02
 texture = ExtResource("tree_tex2")
 
 [node name="Tree505" type="Node3D" parent="Trees" unique_id=1806913428]
-transform = Transform3D(1, 0, -0.000096, 0, 1, 0, 0.000096, 0, 1, -168.12486, -0.47066, 148.93391)
+transform = Transform3D(1, 0, -9.6e-05, 0, 1, 0, 9.6e-05, 0, 1, -168.12486, -0.47066, 148.93391)
 
 [node name="CrossA" type="Sprite3D" parent="Trees/Tree505" unique_id=1881011175]
 transform = Transform3D(1.291495, 0, 1.291495, 0, 1.826449, 0, -1.291495, 0, 1.291495, 0, 13.150433, 0)

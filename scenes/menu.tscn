@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://dysdwlt6pqy6q"]
 
 [ext_resource type="Script" uid="uid://chwyjrg8xd1b2" path="res://scripts/menu.gd" id="1_menu"]
-[ext_resource type="PackedScene" uid="uid://dbgwmenu8f30" path="res://scenes/debug_menu.tscn" id="7_debug"]
 [ext_resource type="Texture2D" uid="uid://70lmscfbv656" path="res://assets/images/menu/menu_card_main.png" id="2_card"]
 [ext_resource type="Texture2D" uid="uid://dx0mu7r2e5aer" path="res://assets/images/enemies/enemy_ogshrek.png" id="3_shrek"]
 [ext_resource type="Texture2D" uid="uid://cv476erly3vdg" path="res://assets/images/enemies/enemy_tpose.png" id="4_tpose"]
 [ext_resource type="Texture2D" uid="uid://63i6jkn8x5i7" path="res://assets/images/enemies/enemy_babyshrek.png" id="5_baby"]
 [ext_resource type="Texture2D" uid="uid://y6trhc0x14ft" path="res://assets/images/enemies/enemy_slenderman.png" id="6_slender"]
+[ext_resource type="PackedScene" uid="uid://dbgwmenu8f30" path="res://scenes/debug_menu.tscn" id="7_debug"]
 
 [sub_resource type="StyleBoxFlat" id="sb_btn"]
 content_margin_top = 4.0
@@ -86,23 +86,22 @@ texture = ExtResource("2_card")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Remake" type="Label" parent="Card" unique_id=1194174010]
+[node name="Remake" type="Label" parent="." unique_id=1194174010]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 264.00003
-offset_top = -10.000046
-offset_right = 264.0
-offset_bottom = -10.000061
+offset_left = 384.0
+offset_top = 18.0
+offset_right = -7.454712
+offset_bottom = -605.9641
 grow_horizontal = 2
 grow_vertical = 2
-rotation = -0.2617994
 theme_override_colors/font_color = Color(0.21960784, 0.53333336, 0.7647059, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 51
-text = "Godot Remake!"
+text = "Remake"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -425,4 +424,4 @@ theme_override_colors/font_color = Color(0.21960784, 0.53333336, 0.7647059, 1)
 theme_override_colors/font_hover_color = Color(0, 0.8, 0.27, 1)
 theme_override_font_sizes/font_size = 26
 
-[node name="DebugMenu" parent="." instance=ExtResource("7_debug")]
+[node name="DebugMenu" parent="." unique_id=1689329648 instance=ExtResource("7_debug")]
